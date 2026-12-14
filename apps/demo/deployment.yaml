@@ -18,7 +18,7 @@ spec:
         runAsNonRoot: true
       containers:
         - name: demo
-          image: ghcr.io/winscc/gitops-demo-app:ab9f90b
+          image: ghcr.io/winscc/gitops-demo-app:94d8c09
           imagePullPolicy: IfNotPresent 
           ports:
             - containerPort: 8080
